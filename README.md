@@ -22,7 +22,7 @@ Este dashboard aplica el marco **"El Gobierno Corporativo frente a la irrupción
 
 ## 🚀 Ver el Dashboard
 
-👉 [Abrir Dashboard](https://TU-USUARIO.github.io/fcc-digital-dashboard/fcc_dashboard_v2.html)
+👉 [Abrir Dashboard](https://acostagloria8.github.io/fcc-digital-dashboard/fcc_dashboard_v2.html)
 
 ## 📚 Marco Conceptual
 
@@ -71,4 +71,4 @@ Verás un banner verde que dice:
 
 Tu URL final será:
 ```
-https://TU-USUARIO.github.io/fcc-digital-dashboard/fcc_dashboard_v2.html
+https://acostagloria8.github.io/fcc-digital-dashboard/fcc_dashboard_v2.html
